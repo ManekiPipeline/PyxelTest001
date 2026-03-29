@@ -15,6 +15,13 @@ venv.bak/
 # Project files
 .mcp.json
 
+# --- Pyxel Web / GitHub Pages ---
+# The following files are required for GitHub Pages and should NOT be ignored:
+# !*.py
+# !*.pyxres
+# !index.html
+
+
 # IDEs and Editors
 .vscode/
 .idea/
